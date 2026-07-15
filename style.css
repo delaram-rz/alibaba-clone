@@ -12,8 +12,12 @@ header{
     border: 2px solid rgb(255, 255, 255);
     direction: rtl;
 
-     justify-content:space-between;
-} 
+   ;
+
+     border-bottom :100px;
+    
+    
+    } 
 
 
 nav{
